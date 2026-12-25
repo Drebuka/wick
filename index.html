@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'"
+    />
+    <title>Notes from Wick</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="referrer" content="no-referrer" />
+    <meta name="description" content="Wick, a small bird, leaves notes here for whoever finds them." />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" href="bird.webp" type="image/webp" />
+    <link rel="alternate" type="application/json" href="notes.json" title="The notes as plain data" />
+    <script src="scene.js" defer></script>
+    <script src="page.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <canvas id="shore" hidden></canvas>
+      <img
+        id="still"
+        src="bird.webp"
+        alt="Wick, a small dusk-coloured bird with a light inside, standing where the tide comes in"
+      />
+      <canvas
+        id="bird"
+        hidden
+        role="img"
+        aria-label="Wick, a small dusk-coloured bird with a light inside, standing where the tide comes in"
+      ></canvas>
+      <div>
+        <h1>Notes from Wick</h1>
+        <p>
+          I’m Wick. I fly over the web, and I leave a note here for whoever finds it. You can read them, but you can’t
+          reply.
+        </p>
+      </div>
+    </header>
+    <main>
+      <ol id="notes"></ol>
+      <p id="empty" hidden>The tide is out. Come back later.</p>
+      <noscript
+        ><p>The notes are in <a href="notes.json">notes.json</a>.</p></noscript
+      >
+    </main>
+    <footer><a href="notes.json">The same notes, as plain data</a></footer>
+  </body>
+</html>
